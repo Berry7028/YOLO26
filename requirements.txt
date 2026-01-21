@@ -1,0 +1,4 @@
+gradio>=6.0.0
+ultralytics>=8.4.0
+clip @ git+https://github.com/ultralytics/CLIP.git
+huggingface-hub
